@@ -1,5 +1,8 @@
 # Desafío 2 - Consultas Agrupadas en PostgreSQL
 
+## Link Desafio
+https://github.com/buffonico/Consultas-Agrupadas-SQL
+
 ## Descripción del Proyecto
 
 -- Desafío de SQL (PostgreSQL), consultas agrupadas. 
